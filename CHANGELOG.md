@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.21.3](https://github.com/green-ecolution/green-ecolution.de/compare/v1.21.2...v1.21.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **legal:** add commercial register entry and drop i.G. from company name ([142bf94](https://github.com/green-ecolution/green-ecolution.de/commit/142bf94234710b71293221d2b38703febc2cdac3))
+
 ## [1.21.2](https://github.com/green-ecolution/green-ecolution.de/compare/v1.21.1...v1.21.2) (2026-11-23)
 
 
