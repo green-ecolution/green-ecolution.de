@@ -110,7 +110,9 @@ const paperGrain = `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000
               </div>
               <div class={rowClasses}>
                 <dt class={labelClasses}>{t('impressum.sections.details.registerLabel')}</dt>
-                <dd>{t('impressum.sections.details.registerPending')}</dd>
+                <dd>
+                  {company.register.number}, {company.register.court}
+                </dd>
               </div>
               <div class={rowClasses}>
                 <dt class={labelClasses}>

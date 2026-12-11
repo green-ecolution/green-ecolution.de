@@ -1,7 +1,8 @@
 export const company = {
-  name: 'Green Ecolution UG (haftungsbeschränkt) i.G.',
+  name: 'Green Ecolution UG (haftungsbeschränkt)',
   street: 'Marsweg 20',
   postalCodeAndCity: '24943 Flensburg',
+  register: { court: 'Amtsgericht Flensburg', number: 'HRB 18719 FL' },
   managingDirector: 'Cedrik Hoffmann',
   managingDirectorAuthorId: 'cedrik-hoffmann',
   parentOrganization: 'PROGEEK Group',
